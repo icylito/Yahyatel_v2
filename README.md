@@ -1,6 +1,4 @@
 # YahyaTel
-
-Project page: [yahyafaisal.dev/yahyatel](https://yahyafaisal.dev/yahyatel)
 Churn prediction and customer retention platform for telecom companies.
 Presented at ICBCT 2026 — 3rd International Conference on Business, Computing and Technology. 
 Check out certificates/BCT_Conference_Certificate.png 
